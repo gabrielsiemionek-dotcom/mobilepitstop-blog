@@ -1,0 +1,69 @@
+{
+  "title": "Ozone Treatment for Cars: How It Works and Is It Safe?",
+  "status": "draft",
+  "publishedAt": "2026-11-27T08:00:00Z",
+  "language": "en",
+  "meta_description": "Ozone breaks down the molecules behind a car smell, but only in an empty car and only after the source is cleaned out. How it works and how to use it safely.",
+  "excerpt": "Ozone reaches the smell in the roof lining, seat foam and vents, but it only lasts if the source has been cleaned out first. How it works, what it can't do, and how to use it safely.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Ozone generator on the armrest of a car with red leather seats, next to a close-up of its timer being set"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "ozone treatment car",
+    "is ozone treatment safe",
+    "ozone generator car",
+    "car odour removal",
+    "does ozone get rid of smoke smell"
+  ],
+  "faq": [
+    {
+      "q": "Is ozone treatment safe for my car?",
+      "a": "Yes, when it's timed to the size of the car and the strength of the smell. Ozone is hard on rubber with heavy, repeated use, so running a generator over and over isn't a good idea."
+    },
+    {
+      "q": "How soon can I drive after an ozone treatment?",
+      "a": "Once the car has been aired out with the doors open and the sharp ozone smell has faded. Nobody should sit in the car while ozone is running or before it has been aired out."
+    },
+    {
+      "q": "Does ozone get rid of cigarette smell?",
+      "a": "It deals with the smell left in places you can't clean, like the roof lining and vents. The tar and nicotine film on the surfaces needs cleaning off first, or the smell builds back up."
+    },
+    {
+      "q": "Why did the smell come back after an ozone treatment?",
+      "a": "Usually because the source is still in the car, such as a spill in the underlay, damp carpet or smoke residue on the fabric. Remove the source, then treat what's left."
+    },
+    {
+      "q": "Is ozone better than an air freshener?",
+      "a": "They do different jobs. An air freshener covers a smell with a stronger scent, while ozone breaks down the molecules causing it."
+    }
+  ],
+  "cta": {
+    "heading": "Smell keeps coming back?",
+    "text": "We take out the source first, then treat what's left with ozone or chlorine dioxide, at your home or workplace. See what's included and book online.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/cigarette/milk/bio-odour-removal"
+  },
+  "plan_id": "ozone-explained",
+  "photos_used": ["P069", "P068", "P070", "P015", "P008"],
+  "insights": {
+    "from": "2026-11-01",
+    "target_queries": [],
+    "applied": "LOW confidence; next plan topic (no search data for any todo topic); title in the searcher's phrasing with the question in it, meta answers in its first sentence, problem-style structure copied from the damp post; links to the cigarette and damp posts instead of competing for their searches"
+  },
+  "share": {
+    "status": "pending",
+    "images": [
+      { "src": "share-1.jpg", "alt": "Ozone generator on the armrest of a car with red leather seats, labelled for use in unoccupied spaces only" },
+      { "src": "share-2.jpg", "alt": "Ozone generator running on the centre armrest between red leather front seats" },
+      { "src": "share-3.jpg", "alt": "Hand setting the timer dial on an ozone generator" },
+      { "src": "share-4.jpg", "alt": "BMW dashboard, air vents and front footwell after an interior clean" }
+    ],
+    "facebook": "Ozone treatment is one of the best tools we have for a smell that won't go, but it's often misunderstood. It breaks down the molecules causing a smell, reaching the roof lining, seat foam and vents where no brush can get to.\n\nTwo things matter. It only ever runs in an empty car, with no people or pets inside, and the car is aired out before anyone gets back in. And it works on what's left after the source has been cleaned out. Ozone a car with a milk spill still in the carpet and the smell comes back.\n\nOur new guide explains how it works, what it can't fix, and how to use a generator safely if you have one.",
+    "instagram": "Ozone isn't a shortcut past cleaning. If the spill, smoke residue or damp is still in the fabric, the smell comes back after the treatment ends.\n\nThe safe order: clean out the source, empty the car completely (no people, pets or plants), run a timed treatment with the car closed, then air it out fully before anyone gets back in.\n\nFull guide on our blog, link in bio.\n\n#odourremoval #ozonetreatment #cardetailing #carvalet #mobilevaleting #cheshire #wirral #flintshire",
+    "google": "Thinking about ozone treatment for a smell in your car? Our new guide explains how it works, why the source has to be cleaned out first, and how to use it safely."
+  }
+}
