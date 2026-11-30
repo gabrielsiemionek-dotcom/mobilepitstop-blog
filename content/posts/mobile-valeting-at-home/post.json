@@ -44,22 +44,45 @@
     "buttonUrl": "https://mobilepitstop.uk/in-out-deep-clean"
   },
   "plan_id": "mobile-what-we-need",
-  "photos_used": ["P003", "P095", "P012", "P099"],
+  "photos_used": [
+    "P003",
+    "P095",
+    "P012",
+    "P099"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "LOW confidence, no search data for this topic; led the title with the searcher's phrase, answered the question in the meta description's first sentence, and used FAQ questions in people's wording"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "White Audi Q2 on a wet driveway with the black MobilePitStop van parked behind it" },
-      { "src": "share-2.jpg", "alt": "Ford Kuga with the driver's door open and the MobilePitStop van alongside, cleaning kit on its shelves" },
-      { "src": "share-3.jpg", "alt": "Grey Vauxhall Grandland after a wash on a residential street, with the van and kit behind" },
-      { "src": "share-4.jpg", "alt": "Red Renault Trafic van covered in snow foam on a driveway" }
+      {
+        "src": "share-1.jpg",
+        "alt": "White Audi Q2 on a wet driveway with the black MobilePitStop van parked behind it"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Ford Kuga with the driver's door open and the MobilePitStop van alongside, cleaning kit on its shelves"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Grey Vauxhall Grandland after a wash on a residential street, with the van and kit behind"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "Red Renault Trafic van covered in snow foam on a driveway"
+      }
     ],
     "facebook": "Booking a mobile valet at home or at work? We mostly need three things: room to open every door fully and walk round the car, a spot where it can stay parked for the whole visit, and the car emptied of personal bits.\n\nWe bring the kit in the van. No driveway is often fine too, as long as the space is legal for the visit and there's room beside the car.\n\nOur new guide covers what helps on the day, street parking, the weather, and which jobs we do at our Birkenhead unit instead.",
     "instagram": "Getting a mobile valet at home? One tip: move the car away from the wall or fence the night before.\n\nWe need the doors to open all the way to get compressed air and the vacuum into the seat rails and door shuts. Half-open doors mean half-reached corners.\n\nFull guide on our blog, link in bio.\n\n#mobilevaleting #carvalet #cardetailing #cheshire #wirral #chester",
-    "google": "Booking a mobile valet at home or work? Our new guide explains what we need from you on the day, what we bring, and what to do if you don't have a driveway."
+    "google": "Booking a mobile valet at home or work? Our new guide explains what we need from you on the day, what we bring, and what to do if you don't have a driveway.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T16:57:46Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/3204777907514745305"
+      }
+    }
   }
 }
