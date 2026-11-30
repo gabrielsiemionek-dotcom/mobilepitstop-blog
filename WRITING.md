@@ -89,7 +89,7 @@ In `body.html`:
 
 ## Social posts
 
-Every post gets a `share` section in `post.json`. When Gab replies "publish", it goes to the MobilePitStop Google Business Profile, once. **Facebook and Instagram are switched off since 30 Nov 2026 (Gab's call): write the `google` caption only and leave `facebook` and `instagram` out.** The notes on those two below are kept in case they come back. Gab approves them together with the post, in the same preview.
+Every post gets a `share` section in `post.json`. When Gab replies "publish", it goes to the MobilePitStop Google Business Profile, once. **Facebook and Instagram are switched off since 30 Nov 2026 (Gab's call): write the `google` caption only and leave `facebook` and `instagram` out.** The notes on those two below are kept in case they come back. Since 30 Nov 2026 the post and its Google post are published automatically (Gab's standing OK); only a post held for one of the reasons in the routine waits for him.
 
 ```json
 "share": {
