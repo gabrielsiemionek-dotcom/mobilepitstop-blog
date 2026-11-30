@@ -48,22 +48,46 @@
     "buttonUrl": "https://mobilepitstop.uk/ceramic-coating"
   },
   "plan_id": "ceramic-worth-it",
-  "photos_used": ["P028", "P087", "P026", "P030", "P038"],
+  "photos_used": [
+    "P028",
+    "P087",
+    "P026",
+    "P030",
+    "P038"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "LOW confidence; next plan topic (no todo topic had search data to justify skipping it); led the title with the search phrase, answered it in the meta's first sentence and the opening, used the damp post's shape (answer, causes, DIY, when to call us, FAQs)"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "Glossy black Audi SUV front after a wash on a brick driveway" },
-      { "src": "share-2.jpg", "alt": "Gloved hand dripping ceramic coating onto a suede applicator pad" },
-      { "src": "share-3.jpg", "alt": "Tight water beads on dark protected paint" },
-      { "src": "share-4.jpg", "alt": "Snow foam on the door and V8 Biturbo badge of a silver Mercedes" }
+      {
+        "src": "share-1.jpg",
+        "alt": "Glossy black Audi SUV front after a wash on a brick driveway"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Gloved hand dripping ceramic coating onto a suede applicator pad"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Tight water beads on dark protected paint"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "Snow foam on the door and V8 Biturbo badge of a silver Mercedes"
+      }
     ],
     "facebook": "Is a ceramic coating worth it? For a car you're keeping for years, with the paint corrected first and washed gently, yes: it's the longest-lasting protection and makes every wash quicker and easier.\n\nBut it won't stop stone chips, it isn't scratch-proof, and it seals in whatever is underneath, swirls included. For a lot of daily drivers, a ceramic sealant is the better buy.\n\nOur new guide explains what a coating does and doesn't do, why the preparation matters more than the bottle, and how to tell which option suits your car.",
     "instagram": "Is a ceramic coating worth it? Only if the paint underneath is worth locking in.\n\nA coating seals in whatever condition the paint is in. Coat swirled paint and you get well-protected swirls. That's why every coating we do starts with a full decontamination, clay bar and machine polish, and why it's booked around the weather: it needs dry conditions to cure.\n\nKeeping the car for years and washing it gently? It's worth it. Selling soon or using brush washes? A sealant will serve you better.\n\nFull guide on our blog, link in bio.\n\n#ceramiccoating #paintprotection #cardetailing #detailing #cheshire #wirral #chester",
-    "google": "Is a ceramic coating worth it on your car? Our new guide explains what a coating does and doesn't do, why the preparation matters most, and when a cheaper ceramic sealant is the better choice."
+    "google": "Is a ceramic coating worth it on your car? Our new guide explains what a coating does and doesn't do, why the preparation matters most, and when a cheaper ceramic sealant is the better choice.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T17:01:00Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/6488174658509910026"
+      }
+    }
   }
 }
