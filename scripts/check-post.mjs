@@ -132,13 +132,14 @@ async function check(dir) {
     const sh = meta.share;
     if (!['pending', 'approved', 'posted', 'skipped'].includes(sh.status)) errors.push('share.status must be "pending", "approved", "posted" or "skipped"');
     const imgs = Array.isArray(sh.images) ? sh.images : [];
-    if (imgs.length < 2 || imgs.length > 10) errors.push(`share.images needs 2-10 images (an Instagram carousel needs at least 2; has ${imgs.length})`);
+    if (imgs.length < 1 || imgs.length > 10) errors.push(`share.images needs 1-10 images (has ${imgs.length}); Google uses the first`);
     for (const im of imgs) {
       if (!im.src || !/\.jpe?g$/i.test(im.src)) errors.push(`share image ${im.src} must be a .jpg (Instagram only accepts JPEG)`);
       else if (!existsSync(path.join(dir, im.src))) errors.push(`share image ${im.src} not found in the post folder`);
       if (!im.alt || im.alt.length < 8) errors.push(`share image ${im.src} needs descriptive alt text`);
     }
-    for (const k of ['facebook', 'instagram', 'google']) if (!sh[k] || !String(sh[k]).trim()) errors.push(`share.${k} caption is missing`);
+    // Only Google is posted to now (30 Nov 2026); Facebook and Instagram captions are optional, checked if present.
+    for (const k of ['google']) if (!sh[k] || !String(sh[k]).trim()) errors.push(`share.${k} caption is missing`);
     const ig = String(sh.instagram || '');
     if (ig.length > 2200) errors.push(`share.instagram is ${ig.length} characters (Instagram's limit is 2,200)`);
     if ((ig.match(/#[\p{L}\d_]+/gu) || []).length > 10) warnings.push('share.instagram has more than 10 hashtags (aim for 3-8)');
@@ -151,7 +152,7 @@ async function check(dir) {
     for (const m of capt.matchAll(/£\s?(\d[\d,.]*)/g)) {
       if (!allowedPrices.has(m[1].replace(/,/g, ''))) errors.push(`a share caption mentions a price (£${m[1]}) that isn't confirmed in facts.json`);
     }
-  } else if (meta.status === 'draft') warnings.push('no share section, so nothing will be posted to Facebook, Instagram or Google');
+  } else if (meta.status === 'draft') warnings.push('no share section, so nothing will be posted to Google');
 
   // images
   for (const m of body.matchAll(/<img\b[^>]*>/gi)) {

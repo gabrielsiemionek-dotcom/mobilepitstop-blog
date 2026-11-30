@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Post a published article's "share" section to Facebook, Instagram and Google Business Profile,
-// through the Make scenario "MPS · Social share".
+// Post a published article's "share" section through the Make scenario "MPS · Social share".
+// Since 30 Nov 2026 that means Google Business Profile only (Gab's call): Facebook and Instagram are switched
+// off in PLATFORMS below. To bring them back, add them to that list again; captions are kept for older posts.
 //
 //   node scripts/share.mjs --approved                                   every approved, not yet posted share
 //   node scripts/share.mjs <slug> <facebook|instagram|google|all>       one article
@@ -10,7 +11,7 @@
 // --approved after every deploy. Never put them in this repo, a prompt or a log.
 //
 // share.status: "pending" (waiting for Gab) -> "approved" (Gab said yes; this script refuses anything
-// else) -> "posted" (all three done). Each platform is posted once: one already recorded under
+// else) -> "posted" (every platform in PLATFORMS done). Each platform is posted once: one already recorded under
 // share.posted is skipped, so a failed platform is retried on its own the next time this runs.
 // The share images must be live on the blog first (Instagram downloads them), so this waits up to
 // 10 minutes for them. Results are written back into post.json; the workflow commits them.
@@ -22,13 +23,13 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS = path.join(ROOT, 'content', 'posts');
 const SITE = 'https://blog.mobilepitstop.uk';
-const PLATFORMS = ['facebook', 'instagram', 'google'];
+const PLATFORMS = ['google']; // was ['facebook', 'instagram', 'google'] until 30 Nov 2026
 
 const [arg, which] = process.argv.slice(2);
 const hook = process.env.MPS_SOCIAL_HOOK;
 const token = process.env.MPS_SOCIAL_TOKEN;
 if (!(arg === '--approved' || (arg && (which === 'all' || PLATFORMS.includes(which))))) {
-  console.error('Usage: node scripts/share.mjs --approved   or   node scripts/share.mjs <slug> <facebook|instagram|google|all>');
+  console.error(`Usage: node scripts/share.mjs --approved   or   node scripts/share.mjs <slug> <${PLATFORMS.join('|')}|all>`);
   process.exit(1);
 }
 if (!hook || !token) {
