@@ -44,22 +44,46 @@
     "buttonUrl": "https://mobilepitstop.uk/in-out-deep-clean"
   },
   "plan_id": "lease-return",
-  "photos_used": ["P063", "P059", "P100", "P077", "P064"],
+  "photos_used": [
+    "P063",
+    "P059",
+    "P100",
+    "P077",
+    "P064"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "LOW confidence, no search data for lease returns; followed the damp-post shape (problem, what fixes it, DIY, where DIY stops, FAQs), led the title with the search phrase plus the fix, answered in the meta's first sentence, and linked the smell and dog hair posts"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "Audi Q7 front interior after a detail: black leather seats, steering wheel, console and clean carpet" },
-      { "src": "share-2.jpg", "alt": "BMW rear footwell and black leather rear seat after cleaning, carpet vacuumed with lines" },
-      { "src": "share-3.jpg", "alt": "Audi Q7 centre console and gear selector, gloss black trim cleaned" },
-      { "src": "share-4.jpg", "alt": "Grey Vauxhall Grandland alloy wheel and dressed tyre after cleaning" }
+      {
+        "src": "share-1.jpg",
+        "alt": "Audi Q7 front interior after a detail: black leather seats, steering wheel, console and clean carpet"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "BMW rear footwell and black leather rear seat after cleaning, carpet vacuumed with lines"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Audi Q7 centre console and gear selector, gloss black trim cleaned"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "Grey Vauxhall Grandland alloy wheel and dressed tyre after cleaning"
+      }
     ],
     "facebook": "Handing back a lease car soon? Most leasing companies inspect the car at collection, and dirt hides what they're looking for. A grubby interior or brown wheels can get marked down for things a proper clean would have sorted.\n\nCleaning can deal with stains, smells, pet hair, brake dust and most light swirls. It can't fix tears, burns, kerbed alloys or dents, and nobody should tell you otherwise.\n\nOur new guide covers what inspectors look at, what you can do yourself, and when to book so the car is at its best on collection day.",
     "instagram": "Lease car going back soon? One tip: get it cleaned a few days to a week before collection, not on the morning.\n\nThat gives seats and carpets time to dry after extraction, lets any smell treatment air out, and leaves you time to get a repair quote if you spot damage. Then photograph every panel, wheel and the interior in daylight on the day it goes.\n\nFull guide on our blog, link in bio.\n\n#carvalet #cardetailing #leasecar #cheshire #wirral #chester",
-    "google": "Handing back a lease car? Our new guide explains what return inspectors look at, what a clean can and can't fix, and when to book it before collection."
+    "google": "Handing back a lease car? Our new guide explains what return inspectors look at, what a clean can and can't fix, and when to book it before collection.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T16:58:28Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/8650931264168557780"
+      }
+    }
   }
 }
