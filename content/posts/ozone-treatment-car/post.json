@@ -48,22 +48,46 @@
     "buttonUrl": "https://mobilepitstop.uk/cigarette/milk/bio-odour-removal"
   },
   "plan_id": "ozone-explained",
-  "photos_used": ["P069", "P068", "P070", "P015", "P008"],
+  "photos_used": [
+    "P069",
+    "P068",
+    "P070",
+    "P015",
+    "P008"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "LOW confidence; next plan topic (no search data for any todo topic); title in the searcher's phrasing with the question in it, meta answers in its first sentence, problem-style structure copied from the damp post; links to the cigarette and damp posts instead of competing for their searches"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "Ozone generator on the armrest of a car with red leather seats, labelled for use in unoccupied spaces only" },
-      { "src": "share-2.jpg", "alt": "Ozone generator running on the centre armrest between red leather front seats" },
-      { "src": "share-3.jpg", "alt": "Hand setting the timer dial on an ozone generator" },
-      { "src": "share-4.jpg", "alt": "BMW dashboard, air vents and front footwell after an interior clean" }
+      {
+        "src": "share-1.jpg",
+        "alt": "Ozone generator on the armrest of a car with red leather seats, labelled for use in unoccupied spaces only"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Ozone generator running on the centre armrest between red leather front seats"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Hand setting the timer dial on an ozone generator"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "BMW dashboard, air vents and front footwell after an interior clean"
+      }
     ],
     "facebook": "Ozone treatment is one of the best tools we have for a smell that won't go, but it's often misunderstood. It breaks down the molecules causing a smell, reaching the roof lining, seat foam and vents where no brush can get to.\n\nTwo things matter. It only ever runs in an empty car, with no people or pets inside, and the car is aired out before anyone gets back in. And it works on what's left after the source has been cleaned out. Ozone a car with a milk spill still in the carpet and the smell comes back.\n\nOur new guide explains how it works, what it can't fix, and how to use a generator safely if you have one.",
     "instagram": "Ozone isn't a shortcut past cleaning. If the spill, smoke residue or damp is still in the fabric, the smell comes back after the treatment ends.\n\nThe safe order: clean out the source, empty the car completely (no people, pets or plants), run a timed treatment with the car closed, then air it out fully before anyone gets back in.\n\nFull guide on our blog, link in bio.\n\n#odourremoval #ozonetreatment #cardetailing #carvalet #mobilevaleting #cheshire #wirral #flintshire",
-    "google": "Thinking about ozone treatment for a smell in your car? Our new guide explains how it works, why the source has to be cleaned out first, and how to use it safely."
+    "google": "Thinking about ozone treatment for a smell in your car? Our new guide explains how it works, why the source has to be cleaned out first, and how to use it safely.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T17:13:45Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/8047793883489465609"
+      }
+    }
   }
 }

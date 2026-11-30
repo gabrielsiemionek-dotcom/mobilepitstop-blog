@@ -48,22 +48,46 @@
     "buttonUrl": "https://mobilepitstop.uk/interior-deep-clean"
   },
   "plan_id": "leather-care",
-  "photos_used": ["P008", "P015", "P047", "P077", "P073"],
+  "photos_used": [
+    "P008",
+    "P015",
+    "P047",
+    "P077",
+    "P073"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "No leather searches in insights yet (LOW); title leads with the search phrase plus the fix, meta answers in its first sentence, damp-post structure (cause, DIY, when DIY isn't enough, FAQs in people's wording)"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "BMW 5 Series front interior after an interior clean: black leather driver's seat, steering wheel and vacuumed carpet" },
-      { "src": "share-2.jpg", "alt": "Black leather rear bench seat with grey stitching after cleaning" },
-      { "src": "share-3.jpg", "alt": "Black leather rear seats and vacuumed rear footwell after an interior clean" },
-      { "src": "share-4.jpg", "alt": "Mercedes E-Class dashboard, steering wheel and black leather driver's seat after an interior clean" }
+      {
+        "src": "share-1.jpg",
+        "alt": "BMW 5 Series front interior after an interior clean: black leather driver's seat, steering wheel and vacuumed carpet"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Black leather rear bench seat with grey stitching after cleaning"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Black leather rear seats and vacuumed rear footwell after an interior clean"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "Mercedes E-Class dashboard, steering wheel and black leather driver's seat after an interior clean"
+      }
     ],
     "facebook": "Leather seats looking shiny? On most modern cars that's a build-up of body oils and grime, not polish. Clean leather usually has a soft, satin look.\n\nThe safe fix: vacuum the seams first, spray a pH-neutral leather cleaner onto a soft brush rather than the seat, work one panel at a time and wipe it off straight away with a clean microfibre. Conditioner comes after cleaning, never instead of it.\n\nOur new guide covers the full routine, perforated and light leather, jeans dye on the bolsters, and the household products to keep well away.",
     "instagram": "Leather seats: clean first, condition second.\n\nOne tip: vacuum the seams and the gap by the console before you touch the leather with a cloth. Otherwise you're dragging grit across the surface, and that's what wears the outer bolster first.\n\nFull guide on our blog, link in bio.\n\n#interiordetailing #leatherseats #cardetailing #carvalet #cheshire #wirral #chester",
-    "google": "Leather car seats looking shiny or grubby? Our new guide explains how to clean them safely at home, when a conditioner helps, and which household products to keep well away."
+    "google": "Leather car seats looking shiny or grubby? Our new guide explains how to clean them safely at home, when a conditioner helps, and which household products to keep well away.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T17:13:47Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/7454363217720556483"
+      }
+    }
   }
 }
