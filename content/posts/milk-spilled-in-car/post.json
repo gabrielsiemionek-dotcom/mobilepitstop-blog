@@ -1,7 +1,7 @@
 {
   "title": "Milk Spilled in Car? How to Clean It and Stop the Smell",
-  "status": "draft",
-  "publishedAt": "2026-11-11T08:00:00Z",
+  "status": "published",
+  "publishedAt": "2026-11-30T16:59:41Z",
   "language": "en",
   "meta_description": "Milk spilled in your car? Blot it, rinse with cold water and dry it fast. Why it smells sour days later, how to fix it yourself, and when it needs extraction.",
   "excerpt": "Spilt milk soaks into the underlay and turns sour a few days later. What to do in the first hour, how to get the smell out yourself, and when it needs extraction.",
@@ -55,7 +55,7 @@
     "applied": "LOW confidence; chose milk-spill over ceramic-worth-it because Topic signals name it as the best fit for the narrow interior-smell pattern that got the damp post seen; copied the damp post's shape, led the title with the search phrase plus the fix, answered in the meta's first sentence; no milk searches in the data yet"
   },
   "share": {
-    "status": "pending",
+    "status": "approved",
     "images": [
       { "src": "share-1.jpg", "alt": "Rear footwell of an Audi Q7 with a freshly vacuumed grey carpet mat" },
       { "src": "share-2.jpg", "alt": "Grey fabric rear seats and footwell of a hatchback after an interior clean" },
