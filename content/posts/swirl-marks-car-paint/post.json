@@ -48,22 +48,44 @@
     "buttonUrl": "https://mobilepitstop.uk/machine-polishing"
   },
   "plan_id": "swirl-marks",
-  "photos_used": ["P028", "P088", "P087"],
+  "photos_used": [
+    "P028",
+    "P088",
+    "P087"
+  ],
   "insights": {
     "from": "2026-11-01",
     "target_queries": [],
     "applied": "LOW confidence, no swirl searches yet; title leads with the search phrase and the fix, and the meta description answers in its first sentence, per the CTR note"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
-      { "src": "share-1.jpg", "alt": "Glossy black Audi bonnet, headlight and front wing after a wash, on a wet block-paved drive" },
-      { "src": "share-2.jpg", "alt": "Black Mercedes G-Class covered in snow foam pre-wash on a gravel drive" },
-      { "src": "share-3.jpg", "alt": "Close-up of snow foam running down silver paint and a V8 Biturbo badge" },
-      { "src": "share-4.jpg", "alt": "Wet white car bonnet and chrome grille trim after a wash, with the MobilePitStop van behind" }
+      {
+        "src": "share-1.jpg",
+        "alt": "Glossy black Audi bonnet, headlight and front wing after a wash, on a wet block-paved drive"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Black Mercedes G-Class covered in snow foam pre-wash on a gravel drive"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Close-up of snow foam running down silver paint and a V8 Biturbo badge"
+      },
+      {
+        "src": "share-4.jpg",
+        "alt": "Wet white car bonnet and chrome grille trim after a wash, with the MobilePitStop van behind"
+      }
     ],
     "facebook": "Swirl marks are thousands of fine scratches in the clear coat, which is why they show up as rings around the sun's reflection on dark paint. Because they're scratches, washing won't shift them, and wax only hides them until it wears off.\n\nWhat removes them is a machine polish, done after a proper decontamination and clay so the polisher works on clean paint. A single-stage polish removes most light swirls, though not every last one, and deeper scratches need more.\n\nOur new guide explains what causes swirls, how to check your own paint, and the washing habits that stop them coming back.",
     "instagram": "Seeing circles in your paint in the sun? Those are swirl marks.\n\nOne tip to stop adding more: never wipe dust or bird droppings off with a dry cloth. Wet it first, or leave it until you wash, because dry grit dragged across the paint is exactly what makes swirls.\n\nFull guide on our blog, link in bio.\n\n#swirlmarks #machinepolishing #cardetailing #carvalet #cheshire #wirral #chester",
-    "google": "Swirl marks are fine scratches in the clear coat, so wax only hides them. Our new guide explains what causes them, how machine polishing removes most of them, and how to stop them coming back."
+    "google": "Swirl marks are fine scratches in the clear coat, so wax only hides them. Our new guide explains what causes them, how machine polishing removes most of them, and how to stop them coming back.",
+    "posted": {
+      "google": {
+        "at": "2026-11-30T16:57:02Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/1199283147207676259"
+      }
+    }
   }
 }
