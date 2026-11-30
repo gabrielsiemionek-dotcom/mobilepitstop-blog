@@ -1,7 +1,7 @@
 {
   "title": "Ozone Treatment for Cars: How It Works and Is It Safe?",
-  "status": "draft",
-  "publishedAt": "2026-11-27T08:00:00Z",
+  "status": "published",
+  "publishedAt": "2026-11-30T17:01:25Z",
   "language": "en",
   "meta_description": "Ozone breaks down the molecules behind a car smell, but only in an empty car and only after the source is cleaned out. How it works and how to use it safely.",
   "excerpt": "Ozone reaches the smell in the roof lining, seat foam and vents, but it only lasts if the source has been cleaned out first. How it works, what it can't do, and how to use it safely.",
@@ -55,7 +55,7 @@
     "applied": "LOW confidence; next plan topic (no search data for any todo topic); title in the searcher's phrasing with the question in it, meta answers in its first sentence, problem-style structure copied from the damp post; links to the cigarette and damp posts instead of competing for their searches"
   },
   "share": {
-    "status": "pending",
+    "status": "approved",
     "images": [
       { "src": "share-1.jpg", "alt": "Ozone generator on the armrest of a car with red leather seats, labelled for use in unoccupied spaces only" },
       { "src": "share-2.jpg", "alt": "Ozone generator running on the centre armrest between red leather front seats" },
