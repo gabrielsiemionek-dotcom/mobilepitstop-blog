@@ -1,0 +1,81 @@
+{
+  "title": "Paint Decontamination: Why Clean Paint Still Feels Rough",
+  "status": "published",
+  "publishedAt": "2026-12-02T07:56:07Z",
+  "language": "en",
+  "meta_description": "Rough paint after a wash, or orange specks on a white car, means bonded tar and iron. How decontamination removes it, the bag test, and safe DIY.",
+  "excerpt": "If your car is clean but the paint feels rough, or white paint has orange specks that won't wash off, it needs decontaminating. Here's what that means and how to do it safely.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Fiat 500L covered in thick snow foam pre-wash outside a brick building"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "paint decontamination",
+    "car paint feels rough after washing",
+    "iron fallout",
+    "orange spots on white car",
+    "clay bar",
+    "bag test"
+  ],
+  "faq": [
+    {
+      "q": "Why does my car paint feel rough after washing?",
+      "a": "Contamination has bonded to the clear coat: iron particles from brake dust, tar and traffic film. A normal wash slides over them, so they need an iron fallout remover, a tar remover and often a clay bar."
+    },
+    {
+      "q": "What are the orange spots on my white car?",
+      "a": "Usually iron fallout: tiny metal particles from brake discs that embed in the paint and rust. An iron fallout remover dissolves them, often turning purple as it works."
+    },
+    {
+      "q": "How do I know if my car needs a clay bar?",
+      "a": "Do the bag test. Wash and dry the car, put your hand in a thin plastic bag and glide it over the paint; if it still feels gritty after chemical decontamination, it needs clay."
+    },
+    {
+      "q": "Can a clay bar damage paint?",
+      "a": "It can leave light marring if it's used without enough lubricant or after it's picked up grit. Use plenty of lubricant, light pressure, and bin any clay you drop."
+    },
+    {
+      "q": "Do I need to protect my paint after decontamination?",
+      "a": "Yes. Decontamination removes most old wax or sealant, so put protection back on straight away to keep the paint smooth for longer."
+    }
+  ],
+  "cta": {
+    "heading": "Get your paint smooth again",
+    "text": "An Exterior Detail includes chemical decontamination of tar, iron fallout and road film, finished with protection, at your home or workplace.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/exterior-detail"
+  },
+  "plan_id": "decontamination",
+  "photos_used": [
+    "P019",
+    "P020",
+    "P034",
+    "P086"
+  ],
+  "insights": {
+    "from": "2026-12-01",
+    "target_queries": [],
+    "applied": "LOW confidence; no tracked searches for this topic, so framed it as a reader's problem (rough paint, orange specks) in title and FAQs, led the meta with the answer, and linked service pages in the body"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Fiat 500L covered in thick snow foam pre-wash outside a brick building"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "White bonnet and chrome grille trim covered in water droplets after washing, MobilePitStop van behind"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Snow foam around an open diesel fuel flap on silver paint"
+      }
+    ],
+    "google": "Car clean but the paint still feels rough, or orange specks on white paint that won't wash off? That's bonded tar and iron fallout. Our new guide explains the bag test, how decontamination removes it, and what you can safely do at home."
+  }
+}
