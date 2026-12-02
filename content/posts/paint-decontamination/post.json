@@ -61,7 +61,7 @@
     "applied": "LOW confidence; no tracked searches for this topic, so framed it as a reader's problem (rough paint, orange specks) in title and FAQs, led the meta with the answer, and linked service pages in the body"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -76,6 +76,12 @@
         "alt": "Snow foam around an open diesel fuel flap on silver paint"
       }
     ],
-    "google": "Car clean but the paint still feels rough, or orange specks on white paint that won't wash off? That's bonded tar and iron fallout. Our new guide explains the bag test, how decontamination removes it, and what you can safely do at home."
+    "google": "Car clean but the paint still feels rough, or orange specks on white paint that won't wash off? That's bonded tar and iron fallout. Our new guide explains the bag test, how decontamination removes it, and what you can safely do at home.",
+    "posted": {
+      "google": {
+        "at": "2026-12-02T07:56:46Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/392815419658614656"
+      }
+    }
   }
 }
