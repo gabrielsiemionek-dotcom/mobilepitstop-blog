@@ -59,7 +59,7 @@
     "applied": "LOW confidence; no tracked searches for this topic, so framed it around specific problems (crumbs in seat rails, sticky console, spilt milk) in H2s and FAQs, led the meta with the answer, and linked service pages in the body"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -74,6 +74,12 @@
         "alt": "Grey fabric rear seats and striped rear mat vacuumed clean"
       }
     ],
-    "google": "Most family-car mess hides where a quick vacuum doesn't reach: under the child seats, down the seat rails and in the cup holders. Our new guide gives the order to clean it in, what to use around children, and when an Interior Deep Clean is worth it."
+    "google": "Most family-car mess hides where a quick vacuum doesn't reach: under the child seats, down the seat rails and in the cup holders. Our new guide gives the order to clean it in, what to use around children, and when an Interior Deep Clean is worth it.",
+    "posted": {
+      "google": {
+        "at": "2026-12-04T07:56:56Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/2062393079665177237"
+      }
+    }
   }
 }
