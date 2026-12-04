@@ -1,0 +1,79 @@
+{
+  "title": "How to Clean a Family Car: Crumbs, Car Seats and Spills",
+  "status": "published",
+  "publishedAt": "2026-12-04T07:56:15Z",
+  "language": "en",
+  "meta_description": "Take the child seats out, loosen crumbs from the rails, vacuum top down, then tackle sticky bits and spills. The order and products for a family car.",
+  "excerpt": "Most family-car mess hides under the child seats, down the seat rails and in the cup holders. Here's the order to clean it in, what to use around children, and when a deep clean is worth it.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Clean grey fabric front seat, vacuumed carpet and seat rail on a Mazda CX-30"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "family car cleaning",
+    "how to clean crumbs out of car",
+    "clean under child car seat",
+    "sticky car console",
+    "car interior deep clean"
+  ],
+  "faq": [
+    {
+      "q": "How do I get crumbs out of car seat rails?",
+      "a": "Slide the seat fully forward and back, loosen the crumbs with compressed air or a stiff detailing brush, then vacuum with a crevice tool. Brushing first matters, because a vacuum slides over crumbs that are wedged in."
+    },
+    {
+      "q": "What can I use to clean my car interior around children?",
+      "a": "Use products made for car interiors, one at a time, sprayed onto a cloth rather than the trim, and wipe off any residue with a clean damp cloth. Skip shiny dressings and let everything dry before the child seats go back in."
+    },
+    {
+      "q": "How do I clean a sticky car console and cup holders?",
+      "a": "Spray an interior cleaner onto a microfibre cloth, work a soft brush into the textured plastic and around buttons, then wipe off with a second damp cloth. Dried juice or milk may need a couple of passes."
+    },
+    {
+      "q": "Why does my car still smell after a spilt milk or sick clean-up?",
+      "a": "The spill has soaked into the seat foam or carpet underlay, where surface cleaning can't reach. It needs source removal by extraction, and sometimes an odour treatment."
+    },
+    {
+      "q": "How often should I clean a family car?",
+      "a": "A quick vacuum under the child seats and a wipe of the cup holders every week or two, and a thorough clean in the right order about once a month, keeps on top of most family cars."
+    }
+  ],
+  "cta": {
+    "heading": "Get the family car back to clean",
+    "text": "An Interior Deep Clean gets the crumbs out of the rails, the stickiness off the console and steam-cleans the contact areas, at your home or workplace.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/interior-deep-clean"
+  },
+  "plan_id": "family-car",
+  "photos_used": [
+    "P067",
+    "P021",
+    "P075"
+  ],
+  "insights": {
+    "from": "2026-12-01",
+    "target_queries": [],
+    "applied": "LOW confidence; no tracked searches for this topic, so framed it around specific problems (crumbs in seat rails, sticky console, spilt milk) in H2s and FAQs, led the meta with the answer, and linked service pages in the body"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Clean grey fabric front seat, vacuumed carpet and seat rail in a Mazda CX-30 with the door open"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "BMW 3 Series centre console, gear selector and vents cleaned to a satin finish"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Grey fabric rear seats and striped rear mat vacuumed clean"
+      }
+    ],
+    "google": "Most family-car mess hides where a quick vacuum doesn't reach: under the child seats, down the seat rails and in the cup holders. Our new guide gives the order to clean it in, what to use around children, and when an Interior Deep Clean is worth it."
+  }
+}
