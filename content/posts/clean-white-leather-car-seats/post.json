@@ -60,7 +60,7 @@
     "applied": "LOW confidence; picked a narrow interior problem it recommends, titled it in searcher phrasing (how to clean white leather car seats + jeans dye), answered in the meta's first sentence, and linked service pages in the body"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -75,6 +75,12 @@
         "alt": "Lotus Eletre interior with light grey seats and white centre console after cleaning"
       }
     ],
-    "google": "White or light leather that looks grey or blue is usually dirty, not ruined, and jeans dye often lifts with the right cleaner and a soft brush. Our new guide covers how to clean it safely, what not to use, and when an Interior Deep Clean is worth it."
+    "google": "White or light leather that looks grey or blue is usually dirty, not ruined, and jeans dye often lifts with the right cleaner and a soft brush. Our new guide covers how to clean it safely, what not to use, and when an Interior Deep Clean is worth it.",
+    "posted": {
+      "google": {
+        "at": "2026-12-07T07:56:12Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/3801382783371384425"
+      }
+    }
   }
 }
