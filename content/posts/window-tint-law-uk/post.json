@@ -59,7 +59,7 @@
     "applied": "LOW confidence and no tint searches yet; next topic in plan order (clay bar skipped, already covered by paint-decontamination). Used its title/meta lessons: main search phrase first, answer in the meta's first sentence, service page linked in the body"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -70,6 +70,12 @@
         "alt": "Rear door window of a grey hatchback covered in water beads"
       }
     ],
-    "google": "UK tint law in short: the windscreen must let through at least 75% of light and the front side windows at least 70%, while the windows behind the driver can be any shade. Our new guide explains what tint percentages mean and why dark front tint catches people out. Window tinting is fitted indoors at our Birkenhead unit, by quote."
+    "google": "UK tint law in short: the windscreen must let through at least 75% of light and the front side windows at least 70%, while the windows behind the driver can be any shade. Our new guide explains what tint percentages mean and why dark front tint catches people out. Window tinting is fitted indoors at our Birkenhead unit, by quote.",
+    "posted": {
+      "google": {
+        "at": "2026-12-09T07:56:51Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/8380759390044143464"
+      }
+    }
   }
 }
