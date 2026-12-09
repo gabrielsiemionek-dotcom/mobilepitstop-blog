@@ -1,0 +1,75 @@
+{
+  "title": "Window Tint Law UK: Which Car Windows Can You Tint?",
+  "status": "published",
+  "publishedAt": "2026-12-09T07:56:07Z",
+  "language": "en",
+  "meta_description": "UK tint law: the windscreen must let through 75% of light and front side windows 70%. Rear windows are unrestricted. What it means for your car.",
+  "excerpt": "The windscreen and front side windows can only be tinted lightly; the windows behind the driver can be any shade. Here's what the percentages mean and why dark front tint catches people out.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Grey Kia EV6 parked outside the MobilePitStop unit, with the branded van behind it"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "window tint law uk",
+    "which car windows can you tint",
+    "front window tint legal uk",
+    "limo tint legal uk",
+    "tint percentage meaning"
+  ],
+  "faq": [
+    {
+      "q": "Can I tint my front windows in the UK?",
+      "a": "Only lightly. The front side windows must let through at least 70% of light, and the glass itself already blocks some, so there's little room for film."
+    },
+    {
+      "q": "Is limo tint legal in the UK?",
+      "a": "On the windows behind the driver, yes: the rear side windows and rear screen are unrestricted. Dark film like limo tint can't go on the windscreen or front side windows."
+    },
+    {
+      "q": "What does a tint percentage mean?",
+      "a": "It's how much visible light the film lets through. A higher number is lighter and a lower number is darker, so 5% film is much darker than 70%."
+    },
+    {
+      "q": "Can the windscreen be tinted?",
+      "a": "Only very lightly. The windscreen must let through at least 75% of light."
+    },
+    {
+      "q": "Do you fit window tint at my house?",
+      "a": "No. Window tinting is a garage service, fitted indoors by a specialist at our unit in Birkenhead, and it's booked by quote."
+    }
+  ],
+  "cta": {
+    "heading": "Darker rear windows, fitted properly",
+    "text": "Window tint is fitted indoors at our Birkenhead unit by a specialist, keeping the front glass within the legal limits. Booked by quote.",
+    "buttonLabel": "Get a tint quote",
+    "buttonUrl": "https://mobilepitstop.uk/window-tinting"
+  },
+  "plan_id": "tint-law",
+  "photos_used": [
+    "P018",
+    "P045",
+    "P037"
+  ],
+  "insights": {
+    "from": "2026-12-01",
+    "target_queries": [],
+    "applied": "LOW confidence and no tint searches yet; next topic in plan order (clay bar skipped, already covered by paint-decontamination). Used its title/meta lessons: main search phrase first, answer in the meta's first sentence, service page linked in the body"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Grey Kia EV6 outside the MobilePitStop unit after an exterior clean"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Rear door window of a grey hatchback covered in water beads"
+      }
+    ],
+    "google": "UK tint law in short: the windscreen must let through at least 75% of light and the front side windows at least 70%, while the windows behind the driver can be any shade. Our new guide explains what tint percentages mean and why dark front tint catches people out. Window tinting is fitted indoors at our Birkenhead unit, by quote."
+  }
+}
