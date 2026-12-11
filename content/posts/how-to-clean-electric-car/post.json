@@ -1,0 +1,76 @@
+{
+  "title": "How to Clean an Electric Car: What's Different",
+  "status": "published",
+  "publishedAt": "2026-12-11T07:56:18Z",
+  "language": "en",
+  "meta_description": "Clean an electric car like any car, but unplug it first, keep the jet off the charge port and treat screens and light seats gently. Here's what changes.",
+  "excerpt": "An EV washes like any other car. What changes is the detail: the charge port, aero wheels, a front boot, big screens, glass roofs and light seats.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Light grey seats, steering wheel, centre console and touchscreen of a Lotus Eletre electric car after an interior clean"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "how to clean electric car",
+    "washing an electric car",
+    "can you pressure wash an electric car",
+    "ev charge port cleaning",
+    "electric car valeting"
+  ],
+  "faq": [
+    {
+      "q": "Can you pressure wash an electric car?",
+      "a": "Yes, the same way as any car. Keep the lance at a sensible distance, keep it off the charge port and sensors, and don't push the nozzle up close under the car."
+    },
+    {
+      "q": "Should I wash my electric car while it's charging?",
+      "a": "No. Unplug it, put the cable away and make sure the charge flap is shut before you start."
+    },
+    {
+      "q": "Do electric cars get less brake dust?",
+      "a": "Usually, because regenerative braking does much of the slowing down. The wheels still pick up road grime and winter salt, so they still need cleaning."
+    },
+    {
+      "q": "Can I take an electric car through an automatic car wash?",
+      "a": "Check your handbook, and use the car's wash mode if it has one. Washing isn't the problem for an EV; the brushes can mark the paint on any car, which is why a careful hand wash is gentler."
+    },
+    {
+      "q": "Do you valet electric cars at home?",
+      "a": "Yes. Our mobile service comes to your home or workplace, roughly within 20 miles of Ellesmere Port. The car just needs to be unplugged before the wash starts."
+    }
+  ],
+  "cta": {
+    "heading": "A proper first clean for your EV",
+    "text": "The In & Out Deep Clean resets an electric car inside and out, at your home or workplace.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/in-out-deep-clean"
+  },
+  "plan_id": "ev-cleaning",
+  "photos_used": [
+    "P014",
+    "P018",
+    "P039",
+    "P047"
+  ],
+  "insights": {
+    "from": "2026-12-01",
+    "target_queries": [],
+    "applied": "LOW confidence and no EV searches in it; next topic in plan order (clay bar skipped, covered by paint-decontamination). Title leads with the search phrase, meta answers it in its first sentence, service pages linked in the body"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Light grey seats, dashboard and vacuumed mat inside a Lotus Eletre electric car after an interior clean"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Grey Kia EV6 outside the MobilePitStop unit after an exterior clean"
+      }
+    ],
+    "google": "An electric car washes like any other car, but unplug it first, keep the pressure washer off the charge port and sensors, and treat the screens and light seats gently. Our new guide covers what's different on an EV, from aero wheels to glass roofs. We clean EVs at your home or workplace."
+  }
+}
