@@ -60,7 +60,7 @@
     "applied": "LOW confidence and no EV searches in it; next topic in plan order (clay bar skipped, covered by paint-decontamination). Title leads with the search phrase, meta answers it in its first sentence, service pages linked in the body"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -71,6 +71,12 @@
         "alt": "Grey Kia EV6 outside the MobilePitStop unit after an exterior clean"
       }
     ],
-    "google": "An electric car washes like any other car, but unplug it first, keep the pressure washer off the charge port and sensors, and treat the screens and light seats gently. Our new guide covers what's different on an EV, from aero wheels to glass roofs. We clean EVs at your home or workplace."
+    "google": "An electric car washes like any other car, but unplug it first, keep the pressure washer off the charge port and sensors, and treat the screens and light seats gently. Our new guide covers what's different on an EV, from aero wheels to glass roofs. We clean EVs at your home or workplace.",
+    "posted": {
+      "google": {
+        "at": "2026-12-11T07:56:45Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/3536053716693136039"
+      }
+    }
   }
 }
