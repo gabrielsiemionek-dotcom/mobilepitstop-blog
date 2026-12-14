@@ -1,0 +1,76 @@
+{
+  "title": "How Often Should You Valet Your Car? Wash vs Deep Clean",
+  "status": "published",
+  "publishedAt": "2026-12-14T07:55:51Z",
+  "language": "en",
+  "meta_description": "Wash your car every two weeks, more often on winter salt, and deep clean it inside and out every three to six months. Here's how to judge what yours needs.",
+  "excerpt": "A careful wash every two weeks and a deep clean every three to six months suits most cars. Here's how winter salt, kids, dogs and parking change that.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "White Audi A4 covered in thick snow foam on a frosty driveway, with the detailing van open behind it"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "how often should you valet your car",
+    "how often should you wash your car",
+    "how often to wash car in winter",
+    "how often should you deep clean your car",
+    "car maintenance wash"
+  ],
+  "faq": [
+    {
+      "q": "Is it bad to wash your car too often?",
+      "a": "Not if it's washed safely. Scratches come from the method, such as a gritty sponge, one dirty bucket or automatic brushes, not from how often the car is washed."
+    },
+    {
+      "q": "How often should you wash your car in winter?",
+      "a": "Every week or two while the roads are salted. Pay most attention to the wheels, arches and sills, where salt and wet grime collect."
+    },
+    {
+      "q": "How often should you clean the inside of your car?",
+      "a": "Shake out the mats and vacuum every week or two, and wipe the steering wheel and touch points. Give the interior a proper deep clean every three to six months, or more often with kids or dogs on board."
+    },
+    {
+      "q": "Does paint protection mean I can wash my car less often?",
+      "a": "No. A sealant or coating makes each wash quicker and easier because dirt doesn't stick as well, but the car still needs regular, careful washing."
+    },
+    {
+      "q": "Can you come and clean my car regularly?",
+      "a": "Yes. Our Detailing Maintenance Plan gives you regular visits at your home or workplace, at a lower price per visit, to keep a deep-cleaned car at that standard."
+    }
+  ],
+  "cta": {
+    "heading": "Keep it clean without thinking about it",
+    "text": "Regular visits at your home or workplace keep a deep-cleaned car at that standard, at a lower price per visit.",
+    "buttonLabel": "See the maintenance plan",
+    "buttonUrl": "https://mobilepitstop.uk/car-detailing-maintenance-plan"
+  },
+  "plan_id": "how-often",
+  "photos_used": [
+    "P044",
+    "P043",
+    "P016",
+    "P093"
+  ],
+  "insights": {
+    "from": "2026-12-01",
+    "target_queries": [],
+    "applied": "LOW confidence and no searches for this topic in it; next topic in plan order (clay bar skipped, covered by paint-decontamination). Title in searcher phrasing, meta answers in its first sentence, three service pages linked in the body, framed around the reader's own car and winter salt"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "White Audi A4 after a hand wash on a frosty driveway"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "White Audi A4 covered in snow foam on a frosty driveway"
+      }
+    ],
+    "google": "How often should you valet your car? For most cars, a careful wash every two weeks and a deep clean inside and out every three to six months, with more frequent washes while the roads are salted. Our new guide explains how to judge what your car needs, and the signs it's due more than a wash."
+  }
+}
