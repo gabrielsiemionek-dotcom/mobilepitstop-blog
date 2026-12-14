@@ -60,7 +60,7 @@
     "applied": "LOW confidence and no searches for this topic in it; next topic in plan order (clay bar skipped, covered by paint-decontamination). Title in searcher phrasing, meta answers in its first sentence, three service pages linked in the body, framed around the reader's own car and winter salt"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -71,6 +71,12 @@
         "alt": "White Audi A4 covered in snow foam on a frosty driveway"
       }
     ],
-    "google": "How often should you valet your car? For most cars, a careful wash every two weeks and a deep clean inside and out every three to six months, with more frequent washes while the roads are salted. Our new guide explains how to judge what your car needs, and the signs it's due more than a wash."
+    "google": "How often should you valet your car? For most cars, a careful wash every two weeks and a deep clean inside and out every three to six months, with more frequent washes while the roads are salted. Our new guide explains how to judge what your car needs, and the signs it's due more than a wash.",
+    "posted": {
+      "google": {
+        "at": "2026-12-14T07:56:26Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/7042602674824652384"
+      }
+    }
   }
 }
