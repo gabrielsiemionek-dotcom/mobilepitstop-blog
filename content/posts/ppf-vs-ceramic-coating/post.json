@@ -1,0 +1,84 @@
+{
+  "title": "PPF vs Ceramic Coating: Which Does Your Car Need?",
+  "status": "published",
+  "publishedAt": "2026-12-16T07:56:25Z",
+  "language": "en",
+  "meta_description": "PPF stops stone chips on the panels it covers; a ceramic coating makes the whole car easier to wash. What each does, what neither can, and when to have both.",
+  "excerpt": "Paint protection film and ceramic coating do different jobs. Film takes stone chips on the front panels; a coating keeps the whole car easier to wash. Here's which your car needs, and when both make sense.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Front wing, headlight and bumper of a white Ford Focus after a wash, the panels that take stone chips"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "ppf vs ceramic coating",
+    "paint protection film vs ceramic coating",
+    "do i need ceramic coating if i have ppf",
+    "ppf and ceramic coating together",
+    "stone chip protection"
+  ],
+  "faq": [
+    {
+      "q": "Is PPF better than ceramic coating?",
+      "a": "Neither is better overall because they do different jobs. PPF protects the panels it covers from stone chips; a ceramic coating covers all the paint and makes it easier to wash, but it's too thin to stop chips."
+    },
+    {
+      "q": "Do I need a ceramic coating if I have PPF?",
+      "a": "Not on the panels the film covers for chip protection, but film usually goes only on the front of the car. A coating protects the roof, doors and boot that the film doesn't, and keeps the whole car easier to wash."
+    },
+    {
+      "q": "Can you put a ceramic coating on top of PPF?",
+      "a": "Yes, it's a common combination. The film goes on first, then the coating, so the film sits on clean, prepared paint."
+    },
+    {
+      "q": "Will PPF hide stone chips I already have?",
+      "a": "No. Film goes over the paint as it is, so chips that are already there stay visible underneath. It protects against new ones on the panels it covers."
+    },
+    {
+      "q": "Which panels should have PPF?",
+      "a": "The ones facing the road ahead, because that's where stones hit: the front bumper, the bonnet or its leading edge, the front wings and the door mirrors."
+    }
+  ],
+  "cta": {
+    "heading": "Not sure which protection suits your car?",
+    "text": "Send a few photos in daylight and we'll tell you straight whether film, a coating, both or a sealant makes sense. Coatings and PPF are booked by quote.",
+    "buttonLabel": "See what's included",
+    "buttonUrl": "https://mobilepitstop.uk/ceramic-coating"
+  },
+  "plan_id": "ppf-vs-ceramic",
+  "photos_used": [
+    "P002",
+    "P096",
+    "P030",
+    "P018"
+  ],
+  "insights": {
+    "from": "2026-12-15",
+    "target_queries": [
+      "ppf vs ceramic coating",
+      "do i need ceramic coating if i have ppf",
+      "can you put ceramic coating on ppf"
+    ],
+    "applied": "MEDIUM confidence; no tracked searches for this topic, so aimed at long specific searches (not the 'ceramic coating' head term), led title and meta with the search phrase and the answer, answer-first shape with a DIY section, body links to service pages and related posts"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Grey Kia EV6 after an exterior clean outside the MobilePitStop unit, branded van behind"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Front bumper, headlights, bonnet and wing of a pale blue Fiat 500 after a wash"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Water beading on the dark paint of a boot lid above a red light bar"
+      }
+    ],
+    "google": "PPF or ceramic coating? Film takes stone chips on the front panels; a coating keeps the whole car easier to wash but won't stop chips. Our new guide explains what each does, when both make sense, and how to choose."
+  }
+}
