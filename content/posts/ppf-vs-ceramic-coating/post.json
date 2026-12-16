@@ -64,7 +64,7 @@
     "applied": "MEDIUM confidence; no tracked searches for this topic, so aimed at long specific searches (not the 'ceramic coating' head term), led title and meta with the search phrase and the answer, answer-first shape with a DIY section, body links to service pages and related posts"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -79,6 +79,12 @@
         "alt": "Water beading on the dark paint of a boot lid above a red light bar"
       }
     ],
-    "google": "PPF or ceramic coating? Film takes stone chips on the front panels; a coating keeps the whole car easier to wash but won't stop chips. Our new guide explains what each does, when both make sense, and how to choose."
+    "google": "PPF or ceramic coating? Film takes stone chips on the front panels; a coating keeps the whole car easier to wash but won't stop chips. Our new guide explains what each does, when both make sense, and how to choose.",
+    "posted": {
+      "google": {
+        "at": "2026-12-16T07:57:00Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/7725297955051809424"
+      }
+    }
   }
 }
