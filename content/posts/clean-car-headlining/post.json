@@ -1,0 +1,78 @@
+{
+  "title": "How to Clean a Car Headlining Without Making It Sag",
+  "status": "draft",
+  "publishedAt": "2026-12-18T07:55:45Z",
+  "language": "en",
+  "meta_description": "Clean a car headlining by keeping it dry: vacuum gently, spray the cloth not the roof, and wipe lightly. Why linings sag, plus smoke stains and water marks.",
+  "excerpt": "A roof lining is fabric glued to foam, and too much water or heat makes it sag. How to clean it safely yourself, what to do about smoke stains and water marks, and when to stop.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "View from the passenger door of a BMW 3 Series towards the windscreen, with the roof lining and overhead console at the top"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "clean car headlining",
+    "how to clean car roof lining",
+    "car headlining sagging after cleaning",
+    "smoke stains on car headlining",
+    "water marks on car headlining"
+  ],
+  "faq": [
+    {
+      "q": "Can you steam clean a car headlining?",
+      "a": "It's best not to. Steam brings heat and moisture together, which is what softens the glue holding the fabric to the roof board, so it can leave the lining loose or sagging."
+    },
+    {
+      "q": "Why is my car headlining sagging after cleaning?",
+      "a": "Too much liquid soaked through the fabric into the foam and softened the glue behind it. Once the lining has come away, cleaning won't stick it back; it usually needs re-trimming."
+    },
+    {
+      "q": "What's the best thing to clean a car headlining with?",
+      "a": "A mild interior fabric or upholstery cleaner, misted onto a microfibre cloth rather than onto the lining. Test it on a hidden patch first and use light pressure."
+    },
+    {
+      "q": "Will cleaning the headlining get rid of a smoke smell?",
+      "a": "Usually not on its own. Smoke odour sits in the seats, carpets and ventilation too, so the whole interior needs treating, not just the roof."
+    },
+    {
+      "q": "How do I get water marks off my car headlining?",
+      "a": "Find and fix the leak first, or the marks will come back. Then work the area lightly with a barely damp cloth and blend the edges, rather than soaking it."
+    }
+  ],
+  "cta": {
+    "heading": "Headlining looking grubby?",
+    "text": "Add a roof lining clean to an Interior Deep Clean, done at your home or workplace. See what's included and book online.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/interior-deep-clean"
+  },
+  "plan_id": "headlining",
+  "photos_used": [
+    "P074",
+    "P055"
+  ],
+  "insights": {
+    "from": "2026-12-15",
+    "target_queries": [
+      "how to clean car headlining",
+      "car headlining sagging after cleaning",
+      "smoke stains on car headlining"
+    ],
+    "applied": "MEDIUM confidence; chose headlining (named best fit for the narrow interior-problem pattern) after clay-bar proved covered by paint-decontamination; title mirrors the search problem, meta answers first, answer-first structure, linked smoke and damp posts plus service pages; no tracked searches for headlining yet, so target_queries are the searches it aims at"
+  },
+  "share": {
+    "status": "pending",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "BMW 3 Series interior seen from the passenger door, with black leather seats, dashboard and roof lining"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "VW Transporter cab with grey fabric seats and dashboard after an interior clean"
+      }
+    ],
+    "google": "The trick to cleaning a car headlining is keeping it dry: vacuum gently, spray the cloth rather than the roof, and wipe lightly in one direction. Soaking it softens the glue and makes the lining sag. Our new guide also covers smoke stains, water marks and when to stop."
+  }
+}
