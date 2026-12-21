@@ -59,7 +59,7 @@
     "applied": "MEDIUM confidence; no tracked searches for this topic, so aimed at long specific searches rather than the head term, title leads with the search phrase, meta answers in its first words, answer-first shape with DIY section, links to service pages and related posts"
   },
   "share": {
-    "status": "approved",
+    "status": "posted",
     "images": [
       {
         "src": "share-1.jpg",
@@ -74,6 +74,12 @@
         "alt": "Gloved hand dripping ceramic coating onto a white suede applicator"
       }
     ],
-    "google": "Before protecting a new car's paint, check it: dealer washes can leave fine swirls, and a sealant or coating locks in whatever's there. Our new guide covers what to look for, sealant vs coating vs PPF, and how to wash new paint safely."
+    "google": "Before protecting a new car's paint, check it: dealer washes can leave fine swirls, and a sealant or coating locks in whatever's there. Our new guide covers what to look for, sealant vs coating vs PPF, and how to wash new paint safely.",
+    "posted": {
+      "google": {
+        "at": "2026-12-21T07:57:04Z",
+        "id": "accounts/105706782953206192106/locations/11181836247395469230/localPosts/126620584020429609"
+      }
+    }
   }
 }
