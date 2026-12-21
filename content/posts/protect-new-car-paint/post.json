@@ -1,0 +1,79 @@
+{
+  "title": "How to Protect a New Car's Paint (and What to Check First)",
+  "status": "published",
+  "publishedAt": "2026-12-21T07:56:19Z",
+  "language": "en",
+  "meta_description": "Yes, protect a new car's paint, but check it first: transport and dealer washes can leave fallout and swirls. Sealant, coating or PPF, and safe washing.",
+  "excerpt": "New paint isn't always perfect by the time you collect the car. What to check before protecting it, which protection suits you, and how to keep it swirl-free from the first wash.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Rear door, fuel flap, rear wing and tail light of a blue-grey Ford Kuga after a wash"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "protect new car paint",
+    "how to protect new car paint",
+    "ceramic coating on a new car",
+    "dealer swirl marks new car",
+    "should i protect my new car paint"
+  ],
+  "faq": [
+    {
+      "q": "Should I get a ceramic coating on a brand-new car?",
+      "a": "It can make sense if you're keeping the car for years and will wash it carefully. Check the paint first, because a coating locks in whatever condition it's in, including any swirls from the dealer wash."
+    },
+    {
+      "q": "Can a brand-new car have swirl marks?",
+      "a": "Yes. Cars are usually washed during dealer preparation, and a brush, dirty mitt or rough towel can leave fine swirls that only show in direct sunlight."
+    },
+    {
+      "q": "Does a new car need polishing before protection?",
+      "a": "Only if the paint has swirls or marks. If it's smooth and clear under a bright light, decontamination and then protection is enough."
+    },
+    {
+      "q": "How soon should I protect a new car's paint?",
+      "a": "As soon as is practical, ideally before it spends a winter on salted roads. Until then, wash it safely with a pre-wash and two buckets so you don't add swirls yourself."
+    }
+  ],
+  "cta": {
+    "heading": "Protect it while it's new",
+    "text": "Our Protection Detail deep cleans the car, decontaminates the paint and adds a 6-month ceramic sealant. Send a few daylight photos if you're not sure what yours needs.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/protection-detail"
+  },
+  "plan_id": "new-car-protection",
+  "photos_used": [
+    "P094",
+    "P082",
+    "P026"
+  ],
+  "insights": {
+    "from": "2026-12-15",
+    "target_queries": [
+      "how to protect new car paint",
+      "ceramic coating on a new car",
+      "can a brand new car have swirl marks"
+    ],
+    "applied": "MEDIUM confidence; no tracked searches for this topic, so aimed at long specific searches rather than the head term, title leads with the search phrase, meta answers in its first words, answer-first shape with DIY section, links to service pages and related posts"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Blue Mini with a white roof after a hand wash on a gravel drive, side panels reflecting the house and trees"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "Blue-grey Ford Kuga after a wash, side and rear wheel"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Gloved hand dripping ceramic coating onto a white suede applicator"
+      }
+    ],
+    "google": "Before protecting a new car's paint, check it: dealer washes can leave fine swirls, and a sealant or coating locks in whatever's there. Our new guide covers what to look for, sealant vs coating vs PPF, and how to wash new paint safely."
+  }
+}
