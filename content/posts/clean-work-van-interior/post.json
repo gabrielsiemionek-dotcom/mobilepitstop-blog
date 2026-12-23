@@ -1,0 +1,84 @@
+{
+  "title": "How to Clean a Work Van Interior and Keep the Cab Clean",
+  "status": "published",
+  "publishedAt": "2026-12-23T07:56:27Z",
+  "language": "en",
+  "meta_description": "Clean a work van cab dry first: clear it, shake the mats, brush dust from vents, vacuum the seat rails, then wipe. A weekly routine and when to get help.",
+  "excerpt": "Site dust, grit and a cab you work from all day. A ten-minute weekly routine to keep a van interior clean, how to treat the dash and seats, and when it needs a deep clean.",
+  "hero": {
+    "src": "hero.webp",
+    "alt": "Red Renault Trafic van covered in snow foam pre-wash on a driveway in the sun"
+  },
+  "social": {
+    "src": "social.webp"
+  },
+  "keywords": [
+    "clean work van interior",
+    "how to clean a van interior",
+    "van cab cleaning",
+    "keep work van clean",
+    "van valeting"
+  ],
+  "faq": [
+    {
+      "q": "How often should I clean my work van's cab?",
+      "a": "A quick routine once a week stops dust and grit building up: rubbish out, mats shaken, vents brushed, seats vacuumed and contact points wiped. A deep clean every few months, or when the weekly routine stops keeping up, sorts what's ground in."
+    },
+    {
+      "q": "How do I get site dust out of my van's vents?",
+      "a": "Brush the vent slats with a soft detailing brush while the vacuum nozzle is held underneath, and do it before any wiping. Dust that keeps coming back usually needs compressed air to blow it out of the vents and joins."
+    },
+    {
+      "q": "Can I use a pressure washer inside my van?",
+      "a": "No. Water forced into the cab can soak the foam and get into wiring and electrics. Take the rubber mats out and wash those outside instead, and keep the inside to brushes, a vacuum and lightly dampened cloths."
+    },
+    {
+      "q": "Why does my van smell damp?",
+      "a": "Usually wet coats, boots and mats in a closed cab, which put moisture into the carpets and seats. Dry the mats before refitting them, don't leave wet kit in overnight, and check the cabin air filter."
+    },
+    {
+      "q": "Do you come to my workplace to clean the van?",
+      "a": "Yes. We're mobile and come to your home or workplace, roughly within 20 miles of Ellesmere Port, across Cheshire, Merseyside and Flintshire."
+    }
+  ],
+  "cta": {
+    "heading": "Cab needs more than a hoover?",
+    "text": "Our Interior Deep Clean blows the dust out of vents and seat rails, steams the contact points and scrubs the plastics back to satin, at your home or workplace.",
+    "buttonLabel": "See prices and book",
+    "buttonUrl": "https://mobilepitstop.uk/interior-deep-clean"
+  },
+  "plan_id": "van-tradespeople",
+  "photos_used": [
+    "P012",
+    "P011",
+    "P057",
+    "P055"
+  ],
+  "insights": {
+    "from": "2026-12-15",
+    "target_queries": [
+      "how to clean a van interior",
+      "clean work van interior",
+      "how to get dust out of van vents"
+    ],
+    "applied": "MEDIUM confidence; no tracked searches for vans, so aimed at long specific searches; title leads with the search phrase, meta answers in its first words, answer-first shape with DIY and where-DIY-stops sections, body links to service pages and four related posts including the damp-smell post"
+  },
+  "share": {
+    "status": "approved",
+    "images": [
+      {
+        "src": "share-1.jpg",
+        "alt": "Red Renault Trafic van covered in snow foam pre-wash on a driveway"
+      },
+      {
+        "src": "share-2.jpg",
+        "alt": "VW Transporter cab with grey fabric seats and rubber mats after an interior clean"
+      },
+      {
+        "src": "share-3.jpg",
+        "alt": "Dark fabric seats in a Renault Trafic cab after cleaning"
+      }
+    ],
+    "google": "Site dust turns to paste the moment it meets a damp cloth, so clean a van cab dry first: mats out, vents brushed, seat rails vacuumed, then wipe. Our new guide has a ten-minute weekly routine and how we deep clean a van cab at your home or workplace."
+  }
+}
